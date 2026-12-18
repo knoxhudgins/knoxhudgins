@@ -1,13 +1,7 @@
 ## Hello
-Although I am not known for my coding ability, I do enjoy to code whenever I am free. My code is beginner to amateur level; I mainly write my code in Python and JavaScript, but I plan to learn Java eventually.
+I attend Townview SEM
+I don't use AI in my code unless stated otherwise
 
-I currently attend Townview School of Science and Engineering in Dallas, Texas.
-
-I generally do not use generative AI in my code, and when I do it is clearly disclosed.
-
-I do not require credit for reuse of any code I may publish, but I also recommend you get your code from another source.
-
-<!--I am typed as an INTP or "Logician" on the MBTI, but I personally feel my personality can change depending on who I'm with. -->
 If you don't know me personally, I can be contacted at knox.hudgins@icloud.com
 
 "Weniger, Aber Besser," Or as I like to say: "Alles Außer Butter."
